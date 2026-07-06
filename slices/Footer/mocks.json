@@ -1,0 +1,21 @@
+[
+  {
+    "__TYPE__": "SharedSliceContent",
+    "variation": "default",
+    "primary": {
+      "address_line_1": "Groner Landstraße 23/25",
+      "address_line_2": "37081 Göttingen",
+      "address_line_3": "Germany",
+      "phone_main": "+49.551.7707.760.0",
+      "phone_sales": "+49.551.7707.760.60",
+      "phone_na": "+1.470.532.1856",
+      "contact_cta_label": "Contact Sales",
+      "contact_cta_link": { "link_type": "Web", "url": "#contact" }
+    },
+    "items": [
+      { "link_label": "Careers", "link_url": { "link_type": "Web", "url": "#" } },
+      { "link_label": "Imprint", "link_url": { "link_type": "Web", "url": "#" } },
+      { "link_label": "Privacy policy", "link_url": { "link_type": "Web", "url": "#" } }
+    ]
+  }
+]

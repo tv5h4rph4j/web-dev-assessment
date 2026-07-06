@@ -1,0 +1,27 @@
+{
+  "id": "partner_program",
+  "type": "SharedSlice",
+  "name": "Partner Program",
+  "description": "3 steps to partnership",
+  "variations": [
+    {
+      "id": "default",
+      "name": "Default",
+      "docURL": "",
+      "version": "initial",
+      "description": "Default",
+      "imageUrl": "",
+      "primary": {
+        "topline": { "type": "Text", "config": { "label": "Topline" } },
+        "headline": { "type": "Text", "config": { "label": "Headline" } },
+        "copy": { "type": "StructuredText", "config": { "label": "Copy", "multi": "paragraph" } }
+      },
+      "items": {
+        "step_label": { "type": "Text", "config": { "label": "Step Label" } },
+        "title": { "type": "Text", "config": { "label": "Title" } },
+        "description": { "type": "Text", "config": { "label": "Description" } },
+        "image": { "type": "Image", "config": { "label": "Image" } }
+      }
+    }
+  ]
+}

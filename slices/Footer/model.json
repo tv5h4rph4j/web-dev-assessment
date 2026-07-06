@@ -1,0 +1,30 @@
+{
+  "id": "footer",
+  "type": "SharedSlice",
+  "name": "Footer",
+  "description": "Site footer",
+  "variations": [
+    {
+      "id": "default",
+      "name": "Default",
+      "docURL": "",
+      "version": "initial",
+      "description": "Default",
+      "imageUrl": "",
+      "primary": {
+        "address_line_1": { "type": "Text", "config": { "label": "Address line 1" } },
+        "address_line_2": { "type": "Text", "config": { "label": "Address line 2" } },
+        "address_line_3": { "type": "Text", "config": { "label": "Address line 2" } },
+        "phone_main": { "type": "Text", "config": { "label": "Main Phone" } },
+        "phone_sales": { "type": "Text", "config": { "label": "Sales Phone" } },
+        "phone_na": { "type": "Text", "config": { "label": "North America Phone" } },
+        "contact_cta_label": { "type": "Text", "config": { "label": "Contact CTA Label" } },
+        "contact_cta_link": { "type": "Link", "config": { "label": "Contact CTA Link" } }
+      },
+      "items": {
+        "link_label": { "type": "Text", "config": { "label": "Link Label" } },
+        "link_url": { "type": "Link", "config": { "label": "Link URL" } }
+      }
+    }
+  ]
+}

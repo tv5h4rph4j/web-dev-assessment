@@ -1,0 +1,37 @@
+[
+  {
+    "__TYPE__": "SharedSliceContent",
+    "variation": "default",
+    "primary": {
+      "topline": "Partner Program",
+      "headline": "Efficient processes right from the start",
+      "copy": [
+        {
+          "type": "paragraph",
+          "text": "Choosing eddyson means choosing a partnership built on trust, quality, and strategic foresight. Our 3-phase program lays the foundation for long-term success.",
+          "spans": []
+        }
+      ]
+    },
+    "items": [
+      {
+        "step_label": "01",
+        "title": "Connect",
+        "description": "Use our form to get in touch with us. Share the most important information about your use case at a glance.",
+        "image": { "url": "images/image_partner-management-handshakel_2400x1500.png" }
+      },
+      {
+        "step_label": "02",
+        "title": "Qualify",
+        "description": "In personal conversations, we align expectations, define requirements, and shape our joint path forward.",
+        "image": { "url": "images/image_partner-management-exchange_2400x1500.png" }
+      },
+      {
+        "step_label": "03",
+        "title": "Launch",
+        "description": "With Select. Connect. Evolve. we onboard your customers, continuously exchange ideas, and grow side by side.",
+        "image": { "url": "images/image_partner-management-general_2400x1500.png" }
+      }
+    ]
+  }
+]

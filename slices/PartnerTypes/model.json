@@ -1,0 +1,33 @@
+{
+  "id": "partner_types",
+  "type": "SharedSlice",
+  "name": "PartnerTypes",
+  "description": "Implementation & Sales partner cards",
+  "variations": [
+    {
+      "id": "default",
+      "name": "Default",
+      "docURL": "",
+      "version": "initial",
+      "description": "Default",
+      "imageUrl": "",
+      "primary": {
+        "headline": { "type": "Text", "config": { "label": "Headline" } },
+        "copy": { "type": "StructuredText", "config": { "label": "Copy", "multi": "paragraph" } },
+        "quote": { "type": "Text", "config": { "label": "Quote" } }
+      },
+      "items": {
+        "group_label": {
+          "type": "Select",
+          "config": {
+            "label": "Group",
+            "options": ["Implementation Partner", "Sales Partner"]
+          }
+        },
+        "title": { "type": "Text", "config": { "label": "Title" } },
+        "description": { "type": "Text", "config": { "label": "Description" } },
+        "image": { "type": "Image", "config": { "label": "Image" } }
+      }
+    }
+  ]
+}

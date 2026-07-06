@@ -1,0 +1,21 @@
+{
+  "id": "contact_form",
+  "type": "SharedSlice",
+  "name": "ContactForm",
+  "description": "Contact form section",
+  "variations": [
+    {
+      "id": "default",
+      "name": "Default",
+      "docURL": "",
+      "version": "initial",
+      "description": "Default",
+      "imageUrl": "",
+      "primary": {
+        "headline": { "type": "Text", "config": { "label": "Headline" } },
+        "copy": { "type": "StructuredText", "config": { "label": "Copy", "multi": "paragraph" } }
+      },
+      "items": {}
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "hero",
+  "type": "SharedSlice",
+  "name": "Hero",
+  "description": "Hero section with title, copy and CTAs",
+  "variations": [
+    {
+      "id": "default",
+      "name": "Default",
+      "docURL": "",
+      "version": "initial",
+      "description": "Default",
+      "imageUrl": "",
+      "primary": {
+        "topline": {
+          "type": "Text",
+          "config": { "label": "Topline", "placeholder": "Fast | Scalable | Successful" }
+        },
+        "side": {
+          "type": "Text",
+          "config": { "label": "Side", "placeholder": "Select. Connect. Evolve." }
+        },
+        "title": {
+          "type": "StructuredText",
+          "config": { "label": "Title", "single": "heading1", "placeholder": "Your partner in the EDI jungle" }
+        },
+        "copy": {
+          "type": "StructuredText",
+          "config": { "label": "Copy", "multi": "paragraph,strong,em" }
+        },
+        "cta_primary_label": { "type": "Text", "config": { "label": "Primary CTA Label" } },
+        "cta_primary_link": { "type": "Link", "config": { "label": "Primary CTA Link" } },
+        "cta_secondary_label": { "type": "Text", "config": { "label": "Secondary CTA Label" } },
+        "cta_secondary_link": { "type": "Link", "config": { "label": "Secondary CTA Link" } },
+        "hero_image_1": { "type": "Image", "config": { "label": "Hero Image", "constraint": {}, "thumbnails": [] } },
+        "hero_image_2": { "type": "Image", "config": { "label": "Hero Image", "constraint": {}, "thumbnails": [] } },
+        "hero_image_3": { "type": "Image", "config": { "label": "Hero Image", "constraint": {}, "thumbnails": [] } }
+      },
+      "items": {}
+    }
+  ]
+}

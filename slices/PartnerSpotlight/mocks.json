@@ -1,0 +1,20 @@
+[
+  {
+    "__TYPE__": "SharedSliceContent",
+    "variation": "default",
+    "items": [
+      { "name": "Wagner", "logo": { "url": "images/logos/Wagner-Logo-Grey.svg" } },
+      { "name": "Lekkerland", "logo": { "url": "images/logos/Lekkerland-Grey.svg" } },
+      { "name": "B.Braun", "logo": { "url": "images/logos/B.Braun-Logo-Grey.svg" } },
+      { "name": "TDK", "logo": { "url": "images/logos/TDK-Logo-Grey.svg" } },
+      { "name": "Nord Drivesystems", "logo": { "url": "images/logos/Getriebebau-Nord-Logo-Grey.svg" } },
+      { "name": "Jockey", "logo": { "url": "images/logos/Jockey-Logo-Grey.svg" } },
+      { "name": "Mitegro", "logo": { "url": "images/logos/Mitegro-Logo-Grey.svg" } },
+      { "name": "Bauhaus", "logo": { "url": "images/logos/Bauhaus-Logo.svg" } },
+      { "name": "Erich Jäger", "logo": { "url": "images/logos/Erich-Jaeger-Logo-Grey.svg" } },
+      { "name": "Fuchs Petrol", "logo": { "url": "images/logos/Fuchs-Petrol-Logo-Grey.svg" } },
+      { "name": "Vileda", "logo": { "url": "images/logos/Vileda-Logo-Grey.svg" } },
+      { "name": "Spax", "logo": { "url": "images/logos/Spax-Logo-Grey.svg" } }
+    ]
+  }
+]
